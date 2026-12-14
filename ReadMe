@@ -43,3 +43,6 @@ Monolithic Architecture  :
  contact microservice
  
  To communicate between user nd contact microservice we need either resttemplate or feignclient
+## GitHub Workflow Practice
+
+This section documents my practice with GitHub branches and pull requests.
